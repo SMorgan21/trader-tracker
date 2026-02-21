@@ -16,6 +16,13 @@ export default {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
         },
+        colors: {
+            brand: {
+                green: '#16a34a',
+                dark: '#0f172a',
+                red: '#dc2626',
+            },
+        },
     },
 
     plugins: [forms],
